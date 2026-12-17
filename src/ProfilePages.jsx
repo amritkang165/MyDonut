@@ -34,7 +34,7 @@ const pages = {
   about: [
     "About",
     "A little about me.",
-    "I’m Amrit Kang, a computer science student at BITS Pilani. I build apps and organize hackathons in Bengaluru.",
+    "I’m Amrit Kang, a developer and community organizer based in Bengaluru. I study at Scaler School of Technology and pursue a B.Sc. in Computer Science at BITS Pilani (2025–2029).",
   ],
   now: [
     "Now",
@@ -145,36 +145,92 @@ export function ProfilePage({ route, patches }) {
               <>
                 {section === "about" && (
                   <>
-                    <h2>Outside the editor</h2>
+                    <h2>What I’m working on</h2>
                     <p>
-                      I played chess at school and learned Kathak for two years.
-                      As a child, I wanted to become an IAS officer.
+                      I build web apps and native tools for Apple devices,
+                      contribute to open source, and bring people together to
+                      build at hackathons. My work spans React, Python, Swift,
+                      and AWS, with projects ranging from everyday utilities
+                      to civic software and research tools.
                     </p>
-                    <h2>Building with people</h2>
+                    <h2>Open source and community</h2>
                     <p>
-                      I led the MeraWard team and co-built ReGit with Muneer
-                      Alam at Gradient Rush.
+                      I’m a core member of the Open Source Club at Scaler School
+                      of Technology, where I’m involved in open-source development
+                      and event planning. I’m also a contributor to Elite Coders
+                      Winter of Code (ECWoC ’27) and Winter of Code Social.
                     </p>
+                    <p>
+                      As a campus representative for Winter of Code in Bengaluru,
+                      I focus on event planning and student recruiting. These roles
+                      sit alongside my own contributions to projects including
+                      Swift Collections, Swiftly, Flisk, OneBusAway, Highlight.js,
+                      Jenkins, and PMD.
+                    </p>
+                    <p>
+                      <a href="/opensource/">Explore my merged contributions ↗</a>
+                    </p>
+                    <h2>Building things I want to use</h2>
+                    <p>
+                      I built <a href="/projects/pocki/">Pocki</a>, an iOS
+                      finance tracker that turns UPI screenshots into expenses,
+                      and <a href="/projects/clippit/">Clippit</a>, a macOS
+                      clipboard manager with searchable history and on-device
+                      text recognition. I also built{" "}
+                      <a href="/projects/khata-ledger/">Khata Ledger</a>, a
+                      voice-first credit ledger for small shops.
+                    </p>
+                    <p>
+                      Working in teams, I led <a href="/projects/meraward/">MeraWard</a>
+                      {" "}at First Commit · Bharat Builds Tour and co-built{" "}
+                      <a href="/projects/regit/">ReGit</a> with Muneer Alam at
+                      Gradient Rush, where we placed in the Top 6. At ProdX,
+                      our team finished in the Top 7 with iffy.ai; I built the
+                      frontend for exploring branching what-if scenarios.
+                    </p>
+                    <Grabware />
+                    <h2>Making room for people to build</h2>
                     <figure>
                       <img
-                        loading="lazy"
+                        loading="eager"
                         src="/images/events/sunbeam-amrit.jpeg"
                         alt="Amrit holding a microphone at Sunbeam"
-                        style={{ maxHeight: 400, width: "auto" }}
+                        style={{ maxHeight: 400, width: "auto", maxWidth: "100%" }}
                       />
-                      <figcaption>
-                        Hosting Sunbeam at Scaler, Bengaluru.
-                      </figcaption>
+                      <figcaption>Hosting Sunbeam at Scaler, Bengaluru.</figcaption>
                     </figure>
                     <p>
-                      With HackClub, I led Bengaluru’s edition of Sunbeam. With
-                      Ignite Room, I helped run three TinyFish hackathons back
-                      to back. The work included coordinating venues,
-                      volunteers, speakers, and partners.
+                      I’m Events Lead at Ignite Room, where I helped run three
+                      TinyFish hackathons back to back in Bengaluru. My work
+                      included coordinating venues, volunteers, speakers, and
+                      partners.
                     </p>
-                    <a href="/experience/">
-                      Read the event stories and see the photos ↗
-                    </a>
+                    <p>
+                      With Hack Club, I organized Bengaluru’s edition of Sunbeam,
+                      a 12-hour hackathon for girls aged 13–18. I worked on
+                      planning, outreach, logistics, and the learning experience
+                      that helped participants start building.
+                    </p>
+                    <p>
+                      I also volunteered as a hospitality coordinator at the
+                      Meta AI hackathon at Scaler, helping with check-ins,
+                      participant queries, schedules, and on-ground coordination.
+                      Earlier, I contributed as a content developer for Yugaantar ’25.
+                    </p>
+                    <p>
+                      <a href="/experience/">Read the event stories and see the photos ↗</a>
+                    </p>
+                    <h2>A little beyond code</h2>
+                    <p>
+                      I played chess at school and learned Kathak for two years.
+                      As a child, I wanted to become an IAS officer. These days,
+                      you’ll find me moving between an editor, an open-source
+                      issue, and the next event I’m helping put together.
+                    </p>
+                    <p>
+                      <a href={identity.linkedin}>Find me on LinkedIn ↗</a>
+                      {" · "}<a href="/resume/">View my résumé ↗</a>
+                    </p>
                   </>
                 )}
                 {section === "now" && (
