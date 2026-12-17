@@ -161,7 +161,7 @@ function x({ project: e, large: t = !1, imageWidth: n, imageHeight: r }) {
             alt: t ? e.imageAlt : ``,
             width: n || 1280,
             height: r || 800,
-            loading: `lazy`,
+            loading: `eager`,
             decoding: `async`,
           })
         : e.image
@@ -184,7 +184,7 @@ function x({ project: e, large: t = !1, imageWidth: n, imageHeight: r }) {
                   alt: t ? e.imageAlt : ``,
                   width: n || 1280,
                   height: r || 800,
-                  loading: `lazy`,
+                  loading: `eager`,
                   decoding: `async`,
                 }),
               ],
@@ -2611,7 +2611,7 @@ function wt({ visible: e, phone: t = !1, imgRef: n }) {
         alt: `Amrit Kang`,
         width: 1077,
         height: 1460,
-        loading: `lazy`,
+        loading: `eager`,
         draggable: !1,
         onContextMenu: (e) => e.preventDefault(),
         "data-cursor": ``,
