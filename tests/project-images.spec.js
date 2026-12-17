@@ -83,12 +83,15 @@ for (const width of [1440, 390]) {
   });
 }
 
-test("reduced motion keeps screenshot controls and disables the traveling bow", async ({
+test("reduced motion keeps screenshot controls without animated transitions", async ({
   page,
 }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/#projects");
-  await expect(page.locator(".road-traveler")).toHaveCSS("display", "none");
+  await expect(page.locator(".studio-project-page")).toHaveCSS(
+    "animation-name",
+    "none",
+  );
   await page.getByRole("tab", { name: "Khata Ledger", exact: true }).click();
   await page
     .getByRole("button", { name: "Enlarge Khata Ledger screenshot" })

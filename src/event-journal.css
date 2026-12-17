@@ -1,0 +1,141 @@
+.event-page {
+  max-width: 1060px;
+  margin: auto;
+}
+.event-page .studio-section-heading {
+  display: none;
+}
+.event-page .event-feature-story {
+  border-top: 1px solid #bdbcb4;
+  padding: 2.5rem 0 3rem;
+}
+.event-page .event-lead,
+.event-page .sunbeam-notes,
+.event-page .tinyfish-notes,
+.event-page .event-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3rem);
+  margin: 1.5rem 0;
+}
+.event-page .sunbeam-notes {
+  grid-template-columns: 1fr 1fr 1.2fr;
+}
+.event-page h3,
+.event-page > section > h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  line-height: 1.08;
+  margin: 0.6rem 0;
+}
+.event-page .studio-kicker,
+.event-page .event-stat span,
+.event-page figcaption {
+  font-size: 0.8rem;
+  color: #605f55;
+}
+.event-page .event-stat strong {
+  font-family: Georgia, serif;
+  font-size: 3rem;
+  margin-right: 0.6rem;
+}
+.event-page .event-stat span br {
+  display: none;
+}
+.event-page figure {
+  margin: 0;
+}
+.event-page .event-photo {
+  width: 100%;
+  position: relative;
+  cursor: zoom-in;
+  background: #eeece5;
+  display: block;
+}
+.event-page .event-photo img {
+  width: 100%;
+  height: auto;
+  max-height: 590px;
+  object-fit: contain;
+  display: block;
+}
+.event-page .event-photo-open {
+  position: absolute;
+  bottom: 0.6rem;
+  right: 0.6rem;
+  padding: 0.45rem;
+  background: white;
+  border-radius: 50%;
+}
+.event-page figcaption,
+.event-page .studio-section-end {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0;
+}
+.event-page .event-note blockquote {
+  font:
+    italic clamp(1.3rem, 2.4vw, 2rem)/1.3 Georgia,
+    serif;
+  margin: 1rem 0;
+}
+.event-page .photo-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  background: #151513;
+  color: white;
+  padding: 1rem;
+  max-height: 95dvh;
+  max-width: 95vw;
+}
+.event-page .photo-dialog::backdrop {
+  background: #000c;
+}
+.event-page .gallery-image {
+  height: auto;
+  max-height: 74dvh;
+  width: auto;
+  max-width: 88vw;
+  object-fit: contain;
+  margin: auto;
+}
+.event-page .gallery-close {
+  display: block;
+  margin-left: auto;
+}
+.event-page .gallery-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.event-page .gallery-controls small {
+  display: block;
+  text-align: center;
+}
+.event-page .gallery-controls button,
+.event-page .gallery-close {
+  padding: 0.6rem;
+  cursor: pointer;
+}
+.event-page > section:last-child p {
+  max-width: 72ch;
+  margin: 1rem 0;
+}
+@media (max-width: 700px) {
+  .event-page .event-lead,
+  .event-page .sunbeam-notes,
+  .event-page .tinyfish-notes,
+  .event-page .event-pair {
+    grid-template-columns: 1fr;
+  }
+  .event-page .event-feature-story {
+    padding: 1.4rem 0;
+  }
+  .event-page .studio-section-end {
+    flex-wrap: wrap;
+  }
+}

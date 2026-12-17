@@ -1,0 +1,112 @@
+@media (min-width: 768px) {
+  .achievement-story-height {
+    height: 1010vh;
+  }
+}
+.inline-milestone {
+  position: absolute;
+  top: 52vh;
+  width: clamp(200px, 28vw, 420px);
+  translate: -50% 0;
+  padding-top: 2rem;
+}
+.inline-milestone::before,
+.achievement-anchor {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  translate: -50% -50%;
+}
+.inline-milestone::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  height: 1.5rem;
+  border-left: 1px solid currentColor;
+}
+.inline-milestone:nth-of-type(2n) {
+  translate: -50% -100%;
+  padding: 0 0 2rem;
+}
+.inline-milestone:nth-of-type(2n)::after,
+.inline-milestone:nth-of-type(2n)::before {
+  top: 100%;
+}
+.inline-milestone:nth-of-type(2n)::after {
+  translate: 0 -100%;
+}
+.achievement-inline {
+  text-align: center;
+}
+.achievement-inline img {
+  display: block;
+  margin: auto;
+  width: auto;
+  max-width: 100%;
+  height: clamp(62px, 13vh, 125px);
+  object-fit: contain;
+}
+.achievement-inline h3 {
+  font-family: var(--font-serif, Georgia), serif;
+  font-size: clamp(1.25rem, 2vw, 1.85rem);
+  line-height: 1.12;
+  margin: 0.6rem 0 0.3rem;
+}
+.achievement-inline p {
+  color: #65625d;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+.achievement-mobile {
+  position: relative;
+  width: 78%;
+  margin: 2.2rem 0;
+  padding-left: 1.25rem;
+}
+.achievement-mobile:nth-child(even) {
+  margin-left: auto;
+}
+.achievement-mobile .achievement-inline {
+  text-align: left;
+}
+.achievement-mobile img {
+  height: 6rem;
+  margin: 0;
+}
+.achievement-anchor {
+  left: 0;
+  top: 3rem;
+}
+
+.timeline-captions {
+  position: absolute;
+  left: 302vw;
+  bottom: 5vh;
+  width: 105vw;
+  display: grid;
+  grid-template-columns: 42fr 32fr 25fr;
+  column-gap: 3vw;
+  align-items: end;
+}
+.timeline-captions p {
+  min-width: 0;
+  margin: 0;
+  font: 400 clamp(1.25rem, min(3vw, 4.4vh), 3rem)/1.08 var(--font-serif, Georgia), serif;
+  text-wrap: balance;
+}
+.timeline-captions p:last-child {
+  font: inherit;
+  font-size: clamp(.85rem, 1.3vw, 1.15rem);
+}
+
+/* Finish achievement reveals 500ms sooner than the standard 900ms reveal. */
+.inline-milestone.reveal,
+.achievement-mobile.reveal {
+  transition-duration: 0.4s;
+}

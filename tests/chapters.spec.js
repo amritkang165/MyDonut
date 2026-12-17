@@ -8,7 +8,7 @@ for (const width of [1440, 390]) {
     const errors = [];
     page.on("pageerror", (error) => errors.push(error.message));
     await page.goto("/");
-    await expect(page.locator("#projects")).toHaveCount(0);
+    await expect(page.locator("#projects")).toHaveCount(1);
     await expect(page.locator("#hosted-events")).toHaveCount(0);
     await page.evaluate(() =>
       scrollTo(0, document.documentElement.scrollHeight),
@@ -76,16 +76,6 @@ for (const width of [1440, 390]) {
     await page
       .locator(".tinyfish-story")
       .screenshot({ path: `test-results/tinyfish-${width}.png` });
-    await page.locator(".sunbeam-moment").evaluate((el) => {
-      scrollTo(
-        0,
-        scrollY +
-          el.getBoundingClientRect().top +
-          el.offsetHeight -
-          el.querySelector(".moment-stage").offsetHeight,
-      );
-    });
-    await expect(page.locator(".moment-after")).not.toHaveAttribute("inert");
     const firstPhoto = page.getByRole("button", {
       name: "Enlarge photo: Sunbeam · Bengaluru, Scaler",
       exact: true,
@@ -156,32 +146,31 @@ test("small phone keeps the hosted stories and photo controls accessible with re
     page.getByRole("button", { name: "Close photo gallery" }),
   ).toBeInViewport();
   await page.keyboard.press("Escape");
-  await page.getByRole("link", { name: "back to the two paths" }).click();
+  await page
+    .getByRole("navigation", { name: "Choose a portfolio chapter" })
+    .getByRole("link", { name: /Projects/ })
+    .click();
   await expect(page.locator("#hosted-events")).toHaveCount(0);
-  await expect(page.locator("#projects")).toHaveCount(0);
+  await expect(page.locator("#projects")).toHaveCount(1);
   await expect(
     page.getByRole("navigation", { name: "Choose a portfolio chapter" }),
   ).toBeInViewport();
 });
 
-test("roads support returning, direct links, and browser Back and Forward", async ({
+test("chapter links support direct URLs, reload, and browser history", async ({
   page,
 }) => {
   await page.goto("/#projects");
+  const nav = page.getByRole("navigation", {
+    name: "Choose a portfolio chapter",
+  });
   await expect(page.locator("#projects-heading")).toBeInViewport();
-  await expect(page.locator("#hosted-events")).toHaveCount(0);
-  await page.getByRole("link", { name: "choose another road" }).click();
-  await expect(page.locator("#projects")).toHaveCount(0);
-  await expect(page.locator("#choices-heading")).toBeFocused();
-  await page.getByRole("link", { name: /Events I hosted/ }).click();
+  await nav.getByRole("link", { name: /Events I hosted/ }).click();
   await expect(page.locator("#events-heading")).toBeFocused();
-  await page.goBack();
-  await expect(page.locator("#hosted-events")).toHaveCount(0);
-  await expect(page.locator("#choices-heading")).toBeInViewport();
+  await expect(page.locator("#projects")).toHaveCount(0);
   await page.goBack();
   await expect(page.locator("#projects-heading")).toBeInViewport();
-  await page.goForward();
-  await expect(page.locator("#projects")).toHaveCount(0);
+  await expect(page.locator("#hosted-events")).toHaveCount(0);
   await page.goForward();
   await expect(page.locator("#events-heading")).toBeInViewport();
   await page.reload();
