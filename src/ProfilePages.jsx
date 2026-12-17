@@ -36,11 +36,6 @@ const pages = {
     "A little about me.",
     "I’m Amrit Kang, a developer and community organizer based in Bengaluru. I study at Scaler School of Technology and pursue a B.Sc. in Computer Science at BITS Pilani (2025–2029).",
   ],
-  now: [
-    "Now",
-    "On my desk.",
-    "I’m studying for a B.Sc. in Computer Science at BITS Pilani, 2025–2029.",
-  ],
   experience: [
     "Experience",
     "A room full of builders.",
@@ -231,28 +226,6 @@ export function ProfilePage({ route, patches }) {
                       <a href={identity.linkedin}>Find me on LinkedIn ↗</a>
                       {" · "}<a href="/resume/">View my résumé ↗</a>
                     </p>
-                  </>
-                )}
-                {section === "now" && (
-                  <>
-                    <h2>Computer science</h2>
-                    <p>My work spans Python, React, Swift, Go, and AWS.</p>
-                    <h2>On my Mac and iPhone</h2>
-                    <p>
-                      <a href="/projects/clippit/">Clippit</a> lets me search
-                      and pin things I’ve copied on my Mac.{" "}
-                      <a href="/projects/pocki/">Pocki</a> turns a UPI
-                      screenshot into an expense on the phone. Both keep their
-                      records on the device.
-                    </p>
-                    <h2>Working upstream</h2>
-                    <p>
-                      In Swift Collections I fixed how a zip operation tracks
-                      its indices when it exits early. In Swiftly I changed how
-                      the tool writes configuration keys so the same settings
-                      produce a stable file.
-                    </p>
-                    <a href="/opensource/">See the merged pull requests ↗</a>
                   </>
                 )}
                 {section === "experience" && (

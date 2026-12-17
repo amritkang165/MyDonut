@@ -1,3 +1,20 @@
 {
-  "rewrites": [{ "source": "/((?!.*\\.).*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/((?!.*\\.).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/now",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/now/",
+      "destination": "/about/",
+      "permanent": true
+    }
+  ]
 }

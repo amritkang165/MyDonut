@@ -22,7 +22,6 @@ export const layout = {
   },
   navigation: [
     ["about", "/about/", true],
-    ["now", "/now/", true],
     ["work", "/work/", true],
     ["open source", "/opensource/", true],
     ["experience", "/experience/"],
