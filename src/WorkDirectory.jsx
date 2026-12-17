@@ -1,3 +1,4 @@
+import { github } from "./workArchive.js";
 import * as g from "react/jsx-runtime";
 import * as _ from "react";
 import { ArrowRight as p, X as h, ArrowUpRight as n } from "lucide-react";
@@ -23,10 +24,11 @@ const v = ({ to: e, ...t }) => (0, g.jsx)(`a`, { href: e, ...t }),
       object: [b, C, S, y, x][t % 5],
       shot: e.image ? s(e.image) : void 0,
       shotAlt: e.imageAlt,
-      live: "/projects/" + e.slug.toLowerCase() + "/",
+      live: e.live,
+      codeLabel: e.codeLabel || "source code",
       code: e.repository,
     })),
-  D = [`All`, `Team projects`, `Personal projects`],
+  D = [`All`, `Team projects`, `Personal projects`, `Repositories`, `Merged PRs`, `Engineering`, `Events`, `Community`, `Hackathons`],
   O = (e) => {
     let t = Math.sin(e * 12.9898 + 78.233) * 43758.5453;
     return t - Math.floor(t);
@@ -74,11 +76,12 @@ function j({ className: e }) {
 function M({ projectRecords: e }) {
   let r = E(e),
     [s, c] = (0, _.useState)(`All`),
+    [query, setQuery] = (0, _.useState)(``),
     [u, d] = (0, _.useState)(null),
     [f, p] = (0, _.useState)(!1),
     m = r
       .map((e, t) => ({ p: e, i: t }))
-      .filter(({ p: e }) => s === `All` || e.tags.includes(s));
+      .filter(({ p: e }) => (s === `All` || e.tags.includes(s)) && `${e.title} ${e.blurb} ${e.tags.join(" ")}`.toLowerCase().includes(query.toLowerCase().trim()));
   return (
     (0, _.useEffect)(() => {
       window.scrollTo(0, 0);
@@ -224,7 +227,7 @@ function M({ projectRecords: e }) {
                 }),
                 (0, g.jsx)(`p`, {
                   className: `mt-4 font-hand text-[clamp(1.3rem,1.9vw,1.8rem)] tracking-wide text-white/80`,
-                  children: `a closer look at the things I build.`,
+                  children: `the things I build, contribute to, and organize.`,
                 }),
               ],
             }),
@@ -274,14 +277,7 @@ function M({ projectRecords: e }) {
             (0, g.jsxs)(`p`, {
               className: `relative mt-6 max-w-2xl text-sm leading-relaxed text-white/75`,
               children: [
-                `These are the things I build. The changes I contribute to other codebases have`,
-                ` `,
-                (0, g.jsx)(`a`, {
-                  href: "/opensource/",
-                  className: `underline underline-offset-4 text-white`,
-                  children: `their own stories ↗`,
-                }),
-                `.`,
+                `${github.repositories.length} public repositories, ${github.mergedPullRequests.length} merged pull requests, and my engineering, community, and event work. GitHub snapshot: ${github.updatedAt}. The PR total includes my own repositories and upstream contributions.`,
               ],
             }),
             (0, g.jsx)(`div`, {
@@ -305,6 +301,14 @@ function M({ projectRecords: e }) {
                 ),
               ),
             }),
+            <div style={{ position: "relative", marginTop: "1.5rem" }}>
+              <label htmlFor="work-search">Search all work</label>
+              <input id="work-search" type="search" value={query}
+                onChange={event => setQuery(event.target.value)}
+                placeholder="Project, repository, contribution, or role"
+                style={{ display: "block", marginTop: 8, padding: "12px 16px", width: "100%", maxWidth: 600, border: "1px solid #ffffff55", borderRadius: 12, background: "#171719", color: "white" }} />
+              <p role="status" style={{ marginTop: 12, color: "#bbb" }}>{m.length} entries{m.length === 0 ? " — try another search or filter." : ""}</p>
+            </div>,
             (0, g.jsx)(`div`, {
               className: `relative mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4`,
               children: m.map(({ p: e, i: t }) =>
@@ -315,12 +319,13 @@ function M({ projectRecords: e }) {
                     onClick: () => d(t),
                     className: `group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] text-left transition-all duration-300 hover:-translate-y-1 hover:border-white/30 hover:bg-white/[0.07]`,
                     children: [
-                      (0, g.jsx)(N, { p: e }),
+                      e.tags.includes("Merged PRs") || e.tags.includes("Repositories") ? null : (0, g.jsx)(N, { p: e }),
                       (0, g.jsxs)(`div`, {
                         className: `min-w-0 p-4 pr-10 sm:p-5 sm:pr-10`,
                         children: [
                           (0, g.jsx)(`p`, {
                             className: `text-lg font-medium`,
+                            style: { overflowWrap: "anywhere" },
                             children: e.title,
                           }),
                           (0, g.jsx)(`p`, {
@@ -512,7 +517,7 @@ function P({ index: e, p: t, onClose: r, onMove: i }) {
                           rel: `noreferrer`,
                           className: `inline-flex items-center gap-2 rounded-full border border-white/40 px-5 py-2.5 transition-colors hover:bg-white/10`,
                           children: [
-                            `code `,
+                            t.codeLabel + ` `,
                             (0, g.jsx)(n, { className: `h-4 w-4` }),
                           ],
                         }),

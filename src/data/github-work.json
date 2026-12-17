@@ -1,0 +1,602 @@
+{
+  "updatedAt": "2026-12-17",
+  "mergedPullRequests": [
+    {
+      "title": "fix(import): stop reporting preserved restart policies as dropped",
+      "url": "https://github.com/flisk-sh/flisk-cli/pull/791",
+      "number": 791,
+      "repository": "flisk-sh/flisk-cli",
+      "mergedAt": "2026-12-11T19:12:15Z"
+    },
+    {
+      "title": "fix(demo): reject non-directory destinations",
+      "url": "https://github.com/flisk-sh/flisk-cli/pull/790",
+      "number": 790,
+      "repository": "flisk-sh/flisk-cli",
+      "mergedAt": "2026-12-12T12:56:03Z"
+    },
+    {
+      "title": "fix: preserve unreadable and symlinked Claude settings",
+      "url": "https://github.com/thecharydev/catnotch/pull/103",
+      "number": 103,
+      "repository": "thecharydev/catnotch",
+      "mergedAt": "2026-12-12T06:47:49Z"
+    },
+    {
+      "title": "fix: reset now playing crash count after healthy runs",
+      "url": "https://github.com/thecharydev/catnotch/pull/102",
+      "number": 102,
+      "repository": "thecharydev/catnotch",
+      "mergedAt": "2026-12-12T06:39:08Z"
+    },
+    {
+      "title": "fix: redact command credentials in shared output",
+      "url": "https://github.com/CeyNova-Labs/ceynox-watch/pull/28",
+      "number": 28,
+      "repository": "CeyNova-Labs/ceynox-watch",
+      "mergedAt": "2026-12-14T13:11:30Z"
+    },
+    {
+      "title": "Write configuration JSON keys in a stable order",
+      "url": "https://github.com/swiftlang/swiftly/pull/629",
+      "number": 629,
+      "repository": "swiftlang/swiftly",
+      "mergedAt": "2026-12-11T14:53:21Z"
+    },
+    {
+      "title": "Cache unresolved current region lookups",
+      "url": "https://github.com/OneBusAway/onebusaway-ios/pull/2206",
+      "number": 2206,
+      "repository": "OneBusAway/onebusaway-ios",
+      "mergedAt": "2026-12-11T12:26:30Z"
+    },
+    {
+      "title": "[java] Fix #6562: Add required resource method patterns to CloseResource",
+      "url": "https://github.com/pmd/pmd/pull/7452",
+      "number": 7452,
+      "repository": "pmd/pmd",
+      "mergedAt": "2026-12-09T17:14:08Z"
+    },
+    {
+      "title": "[java] Fix #6629: ImplicitSwitchFallThrough: Clarify fall-through comment placement for braced switch cases",
+      "url": "https://github.com/pmd/pmd/pull/7451",
+      "number": 7451,
+      "repository": "pmd/pmd",
+      "mergedAt": "2026-12-09T17:54:08Z"
+    },
+    {
+      "title": "fix(projects): report failed Docker inventories in stale checks",
+      "url": "https://github.com/flisk-sh/flisk-cli/pull/454",
+      "number": 454,
+      "repository": "flisk-sh/flisk-cli",
+      "mergedAt": "2026-12-06T18:32:41Z"
+    },
+    {
+      "title": "fix(env): restrict existing files before completing generated values",
+      "url": "https://github.com/flisk-sh/flisk-cli/pull/446",
+      "number": 446,
+      "repository": "flisk-sh/flisk-cli",
+      "mergedAt": "2026-12-06T16:35:52Z"
+    },
+    {
+      "title": "fix(agent): ignore checkpoints in default agent scaffolds",
+      "url": "https://github.com/flisk-sh/flisk-cli/pull/403",
+      "number": 403,
+      "repository": "flisk-sh/flisk-cli",
+      "mergedAt": "2026-12-06T16:46:34Z"
+    },
+    {
+      "title": "fix(distribute): refuse initialization with no apps",
+      "url": "https://github.com/flisk-sh/flisk-cli/pull/402",
+      "number": 402,
+      "repository": "flisk-sh/flisk-cli",
+      "mergedAt": "2026-12-06T16:47:36Z"
+    },
+    {
+      "title": "fix(networks): reject conflicting output modes",
+      "url": "https://github.com/flisk-sh/flisk-cli/pull/401",
+      "number": 401,
+      "repository": "flisk-sh/flisk-cli",
+      "mergedAt": "2026-12-06T18:32:12Z"
+    },
+    {
+      "title": "fix(agent): validate session IDs before sending requests",
+      "url": "https://github.com/flisk-sh/flisk-cli/pull/400",
+      "number": 400,
+      "repository": "flisk-sh/flisk-cli",
+      "mergedAt": "2026-12-06T18:15:23Z"
+    },
+    {
+      "title": "fix(completion): reject conflicting install and output options",
+      "url": "https://github.com/flisk-sh/flisk-cli/pull/398",
+      "number": 398,
+      "repository": "flisk-sh/flisk-cli",
+      "mergedAt": "2026-12-06T17:00:12Z"
+    },
+    {
+      "title": "fix(agent): make session watches safe for pipes",
+      "url": "https://github.com/flisk-sh/flisk-cli/pull/384",
+      "number": 384,
+      "repository": "flisk-sh/flisk-cli",
+      "mergedAt": "2026-12-05T20:22:07Z"
+    },
+    {
+      "title": "Publish versionless release assets for stable download URLs",
+      "url": "https://github.com/jenkinsci/plugin-installation-manager-tool/pull/1010",
+      "number": 1010,
+      "repository": "jenkinsci/plugin-installation-manager-tool",
+      "mergedAt": "2026-12-05T12:39:06Z"
+    },
+    {
+      "title": "fix(swift): keep member names intact at keyword prefixes",
+      "url": "https://github.com/highlightjs/highlight.js/pull/4600",
+      "number": 4600,
+      "repository": "highlightjs/highlight.js",
+      "mergedAt": "2026-12-06T20:10:58Z"
+    },
+    {
+      "title": "[Containers] Fix spanwise zip indices on early exit",
+      "url": "https://github.com/apple/swift-collections/pull/888",
+      "number": 888,
+      "repository": "apple/swift-collections",
+      "mergedAt": "2026-11-30T20:26:22Z"
+    },
+    {
+      "title": "test: use localized labels in card metadata assertion",
+      "url": "https://github.com/OneBusAway/onebusaway-ios/pull/1859",
+      "number": 1859,
+      "repository": "OneBusAway/onebusaway-ios",
+      "mergedAt": "2026-11-21T02:59:50Z"
+    },
+    {
+      "title": "fix: sanitize analytics app names and remove brand test assumptions",
+      "url": "https://github.com/OneBusAway/onebusaway-ios/pull/1858",
+      "number": 1858,
+      "repository": "OneBusAway/onebusaway-ios",
+      "mergedAt": "2026-11-21T03:13:15Z"
+    },
+    {
+      "title": "test: isolate route picker controller tests from MapKit",
+      "url": "https://github.com/OneBusAway/onebusaway-ios/pull/1840",
+      "number": 1840,
+      "repository": "OneBusAway/onebusaway-ios",
+      "mergedAt": "2026-11-20T17:51:55Z"
+    },
+    {
+      "title": "fix(classify): flag SOPS age keys at the macOS default path",
+      "url": "https://github.com/CeyNova-Labs/ceynox-watch/pull/19",
+      "number": 19,
+      "repository": "CeyNova-Labs/ceynox-watch",
+      "mergedAt": "2026-11-20T11:11:58Z"
+    },
+    {
+      "title": "test(history): reject unsupported history schema versions",
+      "url": "https://github.com/ddingddong9/gitmorning/pull/35",
+      "number": 35,
+      "repository": "ddingddong9/gitmorning",
+      "mergedAt": "2026-12-02T04:52:23Z"
+    },
+    {
+      "title": "fix: limit names restored from preferences and host saves",
+      "url": "https://github.com/mauwii/pokerchipcase/pull/166",
+      "number": 166,
+      "repository": "mauwii/pokerchipcase",
+      "mergedAt": "2026-11-19T00:50:45Z"
+    },
+    {
+      "title": "test: cover scheduler propagation and critical paths",
+      "url": "https://github.com/ramos1053/MPP-Viewer-Mac/pull/6",
+      "number": 6,
+      "repository": "ramos1053/MPP-Viewer-Mac",
+      "mergedAt": "2026-11-18T13:58:57Z"
+    },
+    {
+      "title": "test: migrate brief and history checks to Swift Testing",
+      "url": "https://github.com/ddingddong9/gitmorning/pull/34",
+      "number": 34,
+      "repository": "ddingddong9/gitmorning",
+      "mergedAt": "2026-11-19T04:39:41Z"
+    },
+    {
+      "title": "fix: validate complete inputs and expand boundary tests",
+      "url": "https://github.com/boatngin/wirelight/pull/35",
+      "number": 35,
+      "repository": "boatngin/wirelight",
+      "mergedAt": "2026-11-17T13:21:25Z"
+    },
+    {
+      "title": "docs: explain UI demo mode for contributors",
+      "url": "https://github.com/boatngin/wirelight/pull/34",
+      "number": 34,
+      "repository": "boatngin/wirelight",
+      "mergedAt": "2026-11-16T13:13:04Z"
+    },
+    {
+      "title": "feat(grid): route container bulk updates through store batches (#20974)",
+      "url": "https://github.com/neomjs/neo/pull/21118",
+      "number": 21118,
+      "repository": "neomjs/neo",
+      "mergedAt": "2026-11-17T10:20:53Z"
+    },
+    {
+      "title": "Add missing storage units and binary unit names",
+      "url": "https://github.com/mysticcoders/volant/pull/397",
+      "number": 397,
+      "repository": "mysticcoders/volant",
+      "mergedAt": "2026-11-13T19:18:32Z"
+    },
+    {
+      "title": "chore: restore pre-V2 main for feature PR review",
+      "url": "https://github.com/amritkang165/Nakshatraa/pull/1",
+      "number": 1,
+      "repository": "amritkang165/Nakshatraa",
+      "mergedAt": "2026-11-11T20:19:45Z"
+    },
+    {
+      "title": "test(core): cover WGDump parser edge cases",
+      "url": "https://github.com/boatngin/wirelight/pull/14",
+      "number": 14,
+      "repository": "boatngin/wirelight",
+      "mergedAt": "2026-11-12T00:09:17Z"
+    },
+    {
+      "title": "Issue #11163: Remove obsolete FileLength suppression for Main input",
+      "url": "https://github.com/checkstyle/checkstyle/pull/22680",
+      "number": 22680,
+      "repository": "checkstyle/checkstyle",
+      "mergedAt": "2026-11-12T16:54:17Z"
+    },
+    {
+      "title": "feat(macos): add menu playback controls and async status",
+      "url": "https://github.com/Muneer320/klicky/pull/133",
+      "number": 133,
+      "repository": "Muneer320/klicky",
+      "mergedAt": "2026-11-12T14:58:37Z"
+    },
+    {
+      "title": "Report invalid config section types without tracebacks (#126)",
+      "url": "https://github.com/laaielichter/Gulliver/pull/144",
+      "number": 144,
+      "repository": "laaielichter/Gulliver",
+      "mergedAt": "2026-11-16T05:40:43Z"
+    },
+    {
+      "title": "Make SQL syntax errors readable and actionable (#128)",
+      "url": "https://github.com/laaielichter/Gulliver/pull/139",
+      "number": 139,
+      "repository": "laaielichter/Gulliver",
+      "mergedAt": "2026-11-16T05:40:39Z"
+    },
+    {
+      "title": "Add snippets and configurable shortcuts; improve clipboard and OCR reliability",
+      "url": "https://github.com/amritkang165/clippit/pull/13",
+      "number": 13,
+      "repository": "amritkang165/clippit",
+      "mergedAt": "2026-11-10T15:33:42Z"
+    },
+    {
+      "title": "Add a lint warning for comparisons with NULL (#129)",
+      "url": "https://github.com/laaielichter/Gulliver/pull/137",
+      "number": 137,
+      "repository": "laaielichter/Gulliver",
+      "mergedAt": "2026-11-15T08:01:17Z"
+    },
+    {
+      "title": "Fix Python version constraints and package classifiers (#10)",
+      "url": "https://github.com/srebughini/ASALIPY/pull/11",
+      "number": 11,
+      "repository": "srebughini/ASALIPY",
+      "mergedAt": "2026-11-11T08:39:35Z"
+    },
+    {
+      "title": "fix: send failure messages to unified logging",
+      "url": "https://github.com/thecharydev/catnotch/pull/50",
+      "number": 50,
+      "repository": "thecharydev/catnotch",
+      "mergedAt": "2026-11-11T06:00:36Z"
+    },
+    {
+      "title": "feat(core): cancel delayable work on destruction (#20720)",
+      "url": "https://github.com/neomjs/neo/pull/20723",
+      "number": 20723,
+      "repository": "neomjs/neo",
+      "mergedAt": "2026-11-10T15:20:46Z"
+    },
+    {
+      "title": "[java] Fix #6237: Deprecate AddEmptyString without replacement",
+      "url": "https://github.com/pmd/pmd/pull/7311",
+      "number": 7311,
+      "repository": "pmd/pmd",
+      "mergedAt": "2026-11-11T10:06:39Z"
+    },
+    {
+      "title": "Document member-chain indentation after multiline expressions",
+      "url": "https://github.com/nicklockwood/SwiftFormat/pull/2898",
+      "number": 2898,
+      "repository": "nicklockwood/SwiftFormat",
+      "mergedAt": "2026-11-14T11:06:32Z"
+    },
+    {
+      "title": "Fix #470: annotate module result statuses",
+      "url": "https://github.com/NovaCode37/Prism-platform/pull/472",
+      "number": 472,
+      "repository": "NovaCode37/Prism-platform",
+      "mergedAt": "2026-12-05T07:38:19Z"
+    },
+    {
+      "title": "Fix fillGrid() discarding grid corrections on retry",
+      "url": "https://github.com/muneer406/Sudoku-Solver-Python/pull/4",
+      "number": 4,
+      "repository": "muneer406/Sudoku-Solver-Python",
+      "mergedAt": "2026-09-16T12:28:39Z"
+    },
+    {
+      "title": "Add CONTRIBUTORS.md with upstream attribution",
+      "url": "https://github.com/amritkang165/ReGit/pull/1",
+      "number": 1,
+      "repository": "amritkang165/ReGit",
+      "mergedAt": "2026-09-16T06:40:00Z"
+    },
+    {
+      "title": "Fix typo in README regarding agent editing branches",
+      "url": "https://github.com/Muneer320/ReGit/pull/16",
+      "number": 16,
+      "repository": "Muneer320/ReGit",
+      "mergedAt": "2026-09-16T06:10:14Z"
+    },
+    {
+      "title": "Amrit",
+      "url": "https://github.com/Muneer320/ReGit/pull/15",
+      "number": 15,
+      "repository": "Muneer320/ReGit",
+      "mergedAt": "2026-08-22T23:20:55Z"
+    }
+  ],
+  "repositories": [
+    {
+      "name": "swoc-sprint-board",
+      "description": "A small deadline tracker for SWoC contributors. Built with Codex. No account, backend, or API keys needed.",
+      "url": "https://github.com/amritkang165/swoc-sprint-board",
+      "language": "JavaScript",
+      "archived": false
+    },
+    {
+      "name": "coy-discover",
+      "description": "Mobile-first Coy Discover assignment built with Next.js, TypeScript, SQLite, and private mutual matching.",
+      "url": "https://github.com/amritkang165/coy-discover",
+      "language": "TypeScript",
+      "archived": false
+    },
+    {
+      "name": "Wouncy",
+      "description": "Bounce Back: a Haven-inspired memory typing arcade game with Daven",
+      "url": "https://github.com/amritkang165/Wouncy",
+      "language": "JavaScript",
+      "archived": false
+    },
+    {
+      "name": "clippit",
+      "description": "Native macOS clipboard history with local storage and on-device OCR. MIT licensed.",
+      "url": "https://github.com/amritkang165/clippit",
+      "language": "Swift",
+      "archived": false
+    },
+    {
+      "name": "amritkang165",
+      "description": null,
+      "url": "https://github.com/amritkang165/amritkang165",
+      "language": null,
+      "archived": false
+    },
+    {
+      "name": "sql-practice-arena",
+      "description": "Interactive SQL practice app with realistic schemas, built with FastAPI, SQLite, and React.",
+      "url": "https://github.com/amritkang165/sql-practice-arena",
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "name": "receipt-parser",
+      "description": "Turn receipt photos into structured, editable data using React, TypeScript, Express, and SQLite.",
+      "url": "https://github.com/amritkang165/receipt-parser",
+      "language": "TypeScript",
+      "archived": false
+    },
+    {
+      "name": "MyDonut",
+      "description": "My donut 🍩🤎",
+      "url": "https://github.com/amritkang165/MyDonut",
+      "language": "JavaScript",
+      "archived": false
+    },
+    {
+      "name": "meraward",
+      "description": "Know your ward. Route your complaint. See who's ignoring you. Civic accountability PWA for Delhi's 250 MCD wards — built on AWS for First Commit / Bharat Builds Tour 2026.",
+      "url": "https://github.com/amritkang165/meraward",
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "name": "plausible",
+      "description": null,
+      "url": "https://github.com/amritkang165/plausible",
+      "language": "TypeScript",
+      "archived": false
+    },
+    {
+      "name": "khata-ledger",
+      "description": "Voice-first, local-first AI credit ledger for small shopkeepers",
+      "url": "https://github.com/amritkang165/khata-ledger",
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "name": "MERN",
+      "description": null,
+      "url": "https://github.com/amritkang165/MERN",
+      "language": "JavaScript",
+      "archived": false
+    },
+    {
+      "name": "Delulu",
+      "description": "Delulu is a startup-crisis prediction model that rates ideas by market saturation, competitive risk, and founder delusion before the launch sprint turns into a graveyard.",
+      "url": "https://github.com/amritkang165/Delulu",
+      "language": "Jupyter Notebook",
+      "archived": false
+    },
+    {
+      "name": "exHacker",
+      "description": "From idea to production-ready project blueprint in under 30 seconds. AI-powered product studio with research, architecture, planning, and export.",
+      "url": "https://github.com/amritkang165/exHacker",
+      "language": null,
+      "archived": false
+    },
+    {
+      "name": "iffy-ai",
+      "description": "\"What if?\" scenario simulator that returns a typed consequence graph instead of prose. Groq + Zod with a validate-and-repair loop. Top 7 of 350+ teams at ProdX @ NAVERA 26.",
+      "url": "https://github.com/amritkang165/iffy-ai",
+      "language": null,
+      "archived": false
+    },
+    {
+      "name": "gitty",
+      "description": "Gitty is a React Native mobile app that lets developers explore GitHub from their phone — search users, repos, orgs, view trending projects, and use 8 built-in developer tools for branch analysis, commit search, and repo health scoring.",
+      "url": "https://github.com/amritkang165/gitty",
+      "language": "TypeScript",
+      "archived": false
+    },
+    {
+      "name": "Pocki",
+      "description": "Pocki v1 — Your money, simplified. Premium iOS finance tracker. Screenshot any UPI app (GPay, PhonePe, Paytm…) coming next.",
+      "url": "https://github.com/amritkang165/Pocki",
+      "language": "Swift",
+      "archived": false
+    },
+    {
+      "name": "cherrypick",
+      "description": "CherryPick — YPT-style accountability for women builders. Deterministic core + FastAPI + SQLite.",
+      "url": "https://github.com/amritkang165/cherrypick",
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "name": "ReGit",
+      "description": "Git-for-research: a research-native version control system. Content-addressed immutable artifacts, semantic per-type diffing, three-way prose merge, CRDT concurrency, and first-class research provenance. Built for a 13h hackathon.",
+      "url": "https://github.com/amritkang165/ReGit",
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "name": "placement-week-scheduler",
+      "description": "Placement Week Scheduler — CP-SAT scheduling engine with disruption-aware replanning and a coordinator dashboard",
+      "url": "https://github.com/amritkang165/placement-week-scheduler",
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "name": "CLI",
+      "description": null,
+      "url": "https://github.com/amritkang165/CLI",
+      "language": "C",
+      "archived": false
+    },
+    {
+      "name": "my-terminal",
+      "description": null,
+      "url": "https://github.com/amritkang165/my-terminal",
+      "language": "Java",
+      "archived": false
+    },
+    {
+      "name": "Launder-Lens",
+      "description": null,
+      "url": "https://github.com/amritkang165/Launder-Lens",
+      "language": "JavaScript",
+      "archived": false
+    },
+    {
+      "name": "CrowdMind",
+      "description": null,
+      "url": "https://github.com/amritkang165/CrowdMind",
+      "language": "TypeScript",
+      "archived": false
+    },
+    {
+      "name": "Gotermi",
+      "description": null,
+      "url": "https://github.com/amritkang165/Gotermi",
+      "language": "Go",
+      "archived": false
+    },
+    {
+      "name": "cli-staff-graded-assignment-1",
+      "description": null,
+      "url": "https://github.com/amritkang165/cli-staff-graded-assignment-1",
+      "language": "Shell",
+      "archived": false
+    },
+    {
+      "name": "study-companion",
+      "description": "live link",
+      "url": "https://github.com/amritkang165/study-companion",
+      "language": "JavaScript",
+      "archived": false
+    },
+    {
+      "name": "TintAudit",
+      "description": "Built TintAudit, a browser-based accessibility color analysis tool using Swift WebAssembly and Tokamak, implementing WCAG 2.1 contrast calculations, color vision deficiency simulations, and multi-platform code export while running entirely client-side.",
+      "url": "https://github.com/amritkang165/TintAudit",
+      "language": "Swift",
+      "archived": false
+    },
+    {
+      "name": "wearwise",
+      "description": null,
+      "url": "https://github.com/amritkang165/wearwise",
+      "language": "TypeScript",
+      "archived": false
+    },
+    {
+      "name": "Cuphouse",
+      "description": null,
+      "url": "https://github.com/amritkang165/Cuphouse",
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "name": "Oratio",
+      "description": null,
+      "url": "https://github.com/amritkang165/Oratio",
+      "language": null,
+      "archived": false
+    },
+    {
+      "name": "baby-kang",
+      "description": null,
+      "url": "https://github.com/amritkang165/baby-kang",
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "name": "x402-in",
+      "description": "Agent-to-agent commerce protocol with Razorpay settlement — AI proposes, rules decide, humans authorize money.",
+      "url": "https://github.com/amritkang165/x402-in",
+      "language": "Python",
+      "archived": false
+    },
+    {
+      "name": "Budget-Tracker",
+      "description": "A modern JavaScript-based budget tracker with real-time analytics, persistent storage, and an engaging user experience.",
+      "url": "https://github.com/amritkang165/Budget-Tracker",
+      "language": "CSS",
+      "archived": false
+    },
+    {
+      "name": "survival-mob-godot",
+      "description": null,
+      "url": "https://github.com/amritkang165/survival-mob-godot",
+      "language": "JavaScript",
+      "archived": false
+    }
+  ]
+}

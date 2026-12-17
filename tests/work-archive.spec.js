@@ -1,0 +1,20 @@
+import { test, expect } from '@playwright/test';
+import github from '../src/data/github-work.json' with {type:'json'};
+for(const width of [1440,390]) test(`Complete work archive at ${width}px`,async({page})=>{
+  await page.setViewportSize({width,height:900});
+  await page.goto('/work/');
+  await page.getByRole('button',{name:'Merged PRs',exact:true}).click();
+  await expect(page.locator('[data-project-card]')).toHaveCount(github.mergedPullRequests.length);
+  await page.getByRole('searchbox').fill('swift-collections');
+  await expect(page.locator('[data-project-card]')).toHaveCount(1);
+  await page.locator('[data-project-card]').click();
+  await expect(page.getByRole('link',{name:'view merged PR'})).toHaveAttribute('href','https://github.com/apple/swift-collections/pull/888');
+  await page.keyboard.press('Escape');
+  await page.getByRole('searchbox').fill('');
+  await page.getByRole('button',{name:'All',exact:true}).click();
+  const names = await page.locator('[data-project-card]').evaluateAll(cards=>cards.map(card=>card.dataset.projectCard.toLowerCase().replaceAll('-', ' ')));
+  for(const repo of github.repositories) expect(names).toContain(repo.name.toLowerCase().replaceAll('-', ' '));
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.getByRole('button',{name:'Community',exact:true}).click();
+  await expect(page.locator('[data-project-card]')).toHaveCount(4);
+});

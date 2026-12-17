@@ -1,4 +1,5 @@
 import React from "react";
+import { allWork } from "./workArchive.js";
 import { createRoot } from "react-dom/client";
 import WorkDirectory from "./WorkDirectory.jsx";
 import { ProfilePage } from "./ProfilePages.jsx";
@@ -93,7 +94,7 @@ createRoot(document.getElementById("root")).render(
   profile ? (
     <ProfilePage route={route} patches={patches} />
   ) : route === "work" ? (
-    <WorkDirectory projectRecords={records} />
+    <WorkDirectory projectRecords={allWork(records)} />
   ) : (
     <LiveStory projectRecords={records} upstreamRecords={featuredPatches} />
   ),

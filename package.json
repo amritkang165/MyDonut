@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "sync:work": "node scripts/sync-work.mjs",
     "preview": "vite preview",
-    "test:e2e": "playwright test reframe.spec.js",
+    "test:e2e": "playwright test reframe.spec.js work-archive.spec.js",
     "format": "prettier --write src index.html playwright.config.js tests README.md"
   },
   "dependencies": {
