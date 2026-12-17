@@ -8,20 +8,12 @@ const r = (e) => e.tags,
   s = (e) => e,
   i = (...args) => args.filter(Boolean).join(" ");
 const v = ({ to: e, ...t }) => (0, g.jsx)(`a`, { href: e, ...t }),
-  y = `/images/story/amrit-kathak.webp`,
-  b = `/images/story/amrit-mic.webp`,
-  x = `/images/story/amrit-chess.webp`,
-  S = `/images/story/amrit-mic.webp`,
-  C = `/images/story/obj3d-keys.webp`,
-  w = `/images/story/amrit-kathak.webp`,
-  T = `/images/story/amrit-portrait.webp`,
   E = (e) =>
     e.map((e, t) => ({
       title: e.name,
       tags: r(e),
       blurb: e.description,
       long: e.spotlight || e.description,
-      object: [b, C, S, y, x][t % 5],
       shot: e.image ? s(e.image) : void 0,
       shotAlt: e.imageAlt,
       live: e.live,
@@ -191,13 +183,6 @@ function M({ projectRecords: e }) {
           className: `relative grid min-h-[100svh] place-items-center px-5`,
           children: [
             (0, g.jsx)(A, {}),
-            (0, g.jsx)(`img`, {
-              src: w,
-              alt: ``,
-              "aria-hidden": `true`,
-              draggable: !1,
-              className: `pointer-events-none absolute bottom-0 right-0 w-[110vw] max-w-none translate-x-[8%] translate-y-[38%] md:w-[52vw] md:translate-x-[6%] md:translate-y-[30%] [mask-image:linear-gradient(to_top,black_60%,transparent)]`,
-            }),
             (0, g.jsx)(`svg`, {
               "aria-hidden": `true`,
               className: `pointer-events-none absolute inset-0 h-full w-full`,
@@ -211,12 +196,6 @@ function M({ projectRecords: e }) {
                 strokeWidth: `1.4`,
                 vectorEffect: `non-scaling-stroke`,
               }),
-            }),
-            (0, g.jsx)(`img`, {
-              src: T,
-              alt: `Amrit floating into the project directory`,
-              draggable: !1,
-              className: `animate-float-object absolute left-[6%] top-[14%] w-[25vw] max-w-[240px] md:left-[8%] md:top-[30%] md:w-[18vw]`,
             }),
             (0, g.jsxs)(`div`, {
               className: `absolute left-6 top-[44%] md:left-[36vw] md:top-[20vh]`,
